@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FridayFinds — Real Black Friday Deals, Checked 27 Nov 2026</title>
+<meta name="description" content="A Black Friday and Cyber Monday deal finder. 32 real deals checked on 27 Nov 2026, each with store link, sale price, usual price, discount and an honest is-it-really-a-deal verdict.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">FF</span>
+      <div>
+        <h1>FridayFinds</h1>
+        <p class="tagline">Real Black Friday deals, checked by hand — not scraped, not guessed.</p>
+      </div>
+    </div>
+    <p class="checked-note">Prices checked <strong>27 Nov 2026, 15:05 WIB</strong> at the named store or in a deals roundup naming it. Prices can move — tap through to confirm before you buy.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="stats" id="stats" aria-label="Deal summary">
+    <div class="stat"><span class="stat-num" id="stat-count">32</span><span class="stat-label">deals listed</span></div>
+    <div class="stat"><span class="stat-num" id="stat-best">77%</span><span class="stat-label">biggest discount</span></div>
+    <div class="stat"><span class="stat-num" id="stat-lows">4</span><span class="stat-label">new lows</span></div>
+    <div class="stat"><span class="stat-num">4</span><span class="stat-label">stores covered</span></div>
+  </section>
+
+  <section class="controls" aria-label="Search and filters">
+    <label class="search-box">
+      <span class="visually-hidden">Search deals</span>
+      <input type="search" id="search" placeholder="Search a product, brand or store…" autocomplete="off">
+    </label>
+    <div class="filter-row">
+      <label>Category
+        <select id="category">
+          <option value="all">All categories</option>
+          <option value="Electronics">Electronics</option>
+          <option value="Audio">Audio</option>
+          <option value="Wearables">Wearables</option>
+          <option value="Gaming">Gaming</option>
+          <option value="Home &amp; Kitchen">Home &amp; Kitchen</option>
+          <option value="Toys">Toys</option>
+        </select>
+      </label>
+      <label>Store
+        <select id="store">
+          <option value="all">All stores</option>
+          <option value="Amazon">Amazon</option>
+          <option value="Best Buy">Best Buy</option>
+          <option value="Walmart">Walmart</option>
+          <option value="Target">Target</option>
+        </select>
+      </label>
+      <label>Min. discount
+        <select id="min-discount">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort
+        <select id="sort">
+          <option value="discount">Best deals first (biggest % off)</option>
+          <option value="saving">Biggest cash saving first</option>
+          <option value="price-low">Lowest sale price first</option>
+          <option value="price-high">Highest sale price first</option>
+        </select>
+      </label>
+    </div>
+    <div class="chip-row" id="chips" aria-label="Quick category filters"></div>
+  </section>
+
+  <p class="result-line" id="result-line" role="status"></p>
+  <section class="deal-grid" id="deal-grid" aria-live="polite"></section>
+  <p class="empty-note" id="empty-note" hidden>No deals match those filters. Try clearing the search or lowering the minimum discount.</p>
+
+  <section class="how">
+    <h2>How to read a verdict</h2>
+    <ul>
+      <li><span class="badge badge-new-low">NEW LOW</span> — the lowest price reported for this product this season.</li>
+      <li><span class="badge badge-strong">STRONG PRICE</span> — a genuinely large cut against its usual price.</li>
+      <li><span class="badge badge-routine">ROUTINE SALE</span> — a real discount, but small or typical for this item.</li>
+    </ul>
+    <p>Every card shows where its price was read and when. A discount is only listed when the sale price and the usual price were both shown by that source, and the percentage is worked out from those two prices.</p>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>FridayFinds is an independent deal finder. It is not affiliated with Amazon, Best Buy, Walmart or Target. Store names are used only to say where a deal was found. All prices in US dollars, checked 27 Nov 2026, 15:05 WIB.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
