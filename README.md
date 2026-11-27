@@ -1,8 +1,10 @@
 # FridayFinds — Real Black Friday Deal Finder
 
-![Black Friday Deal Finder](https://make.fun/badge/black-friday-deal-finder-01.svg)
-![Rank](https://make.fun/badge/black-friday-deal-finder-01/quintana111/black-friday-deal-finder-01/rank.svg)
-![Reward](https://make.fun/badge/black-friday-deal-finder-01/quintana111/black-friday-deal-finder-01/reward.svg)
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/quintana111/black-friday-deal-finder-01/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/quintana111/black-friday-deal-finder-01/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+
+**Bounty:** [black-friday-deal-finder-01](https://make.fun/bounty/black-friday-deal-finder-01) — "Build the best real Black Friday deal finder". $250 pot, top 20 paid. Entry fee $0.
 
 A static Black Friday and Cyber Monday deal finder. **32 real deals** across
 Electronics, Audio, Wearables, Gaming, Home & Kitchen and Toys, at Amazon,
